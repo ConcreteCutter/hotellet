@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boka rum på Grand Haven Hotel & Resort.">
+  <title>Boka rum | Grand Haven Hotel &amp; Resort</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="banner">
+      <div class="banner-inner">
+        <picture>
+          <source media="(max-width: 500px)" srcset="images/logo-smal.webp">
+          <img
+            src="images/logo-bred.webp"
+            alt="Grand Haven Hotel och Resort – vy över loungen mot havet vid solnedgång"
+            class="banner-img"
+            width="1000"
+            height="172"
+          >
+        </picture>
+      </div>
+    </div>
+
+    <nav class="nav-bar" aria-label="Huvudnavigation">
+      <div class="nav-inner">
+        <a href="index.html" class="brand-link">GRAND HAVEN</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+          aria-label="Öppna eller stäng meny"
+        >
+          <span>Meny</span>
+          <span aria-hidden="true">&#9776;</span>
+        </button>
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="boka.html" aria-current="page">Boka</a></li>
+          <li><a href="hitta.html">Hitta</a></li>
+          <li><a href="sevardigheter.html">Sevärdheter</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="card" aria-labelledby="booking-heading">
+      <h1 id="booking-heading">Boka rum</h1>
+      <form id="booking-form">
+        <div class="form-row">
+          <label for="firstname">Förnamn</label>
+          <input id="firstname" name="firstname" type="text" required autocomplete="given-name">
+        </div>
+
+        <div class="form-row">
+          <label for="lastname">Efternamn</label>
+          <input id="lastname" name="lastname" type="text" required autocomplete="family-name">
+        </div>
+
+        <div class="form-row">
+          <label for="roomtype">Rumstyp</label>
+          <select id="roomtype" name="roomtype">
+            <option value="standard">Standardrum</option>
+            <option value="deluxe">Deluxerum med havsutsikt</option>
+            <option value="svit">Svit</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Övrigt</label>
+          <textarea id="notes" name="notes" rows="4"></textarea>
+        </div>
+
+        <span class="fieldset-label">Godkänner GDPR:</span>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input id="gdpr-ja" name="gdpr" type="radio" value="ja" checked>
+            <span>Ja</span>
+          </label>
+          <label class="radio-option">
+            <input id="gdpr-nej" name="gdpr" type="radio" value="nej">
+            <span>Nej</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn">Skicka</button>
+        <p id="form-status" class="status-msg" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      GRAND HAVEN | Storgatan 1 | 123 45 Storstad | Telefon: 123-123 123 33
+    </div>
+  </footer>
+</body>
+</html>

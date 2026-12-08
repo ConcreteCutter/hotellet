@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Upptäck sevärdheter nära Grand Haven Hotel & Resort.">
+  <title>Sevärdheter | Grand Haven Hotel &amp; Resort</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="banner">
+      <div class="banner-inner">
+<picture>
+  <source media="(max-width: 500px)" srcset="images/logo-smal.webp">
+  <img
+    src="images/logo-bred.webp"
+    alt="Grand Haven Hotel och Resort – vy över loungen mot havet vid solnedgång"
+    class="banner-img"
+    width="1000"
+    height="172"
+  >
+</picture>
+      </div>
+    </div>
+
+    <nav class="nav-bar" aria-label="Huvudnavigation">
+      <div class="nav-inner">
+        <a href="index.html" class="brand-link">GRAND HAVEN</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+          aria-label="Öppna eller stäng meny"
+        >
+          <span>Meny</span>
+          <span aria-hidden="true">&#9776;</span>
+        </button>
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="boka.html">Boka</a></li>
+          <li><a href="hitta.html">Hitta</a></li>
+          <li><a href="sevardigheter.html" aria-current="page">Sevärdheter</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <div class="grid-two">
+<section class="card" aria-labelledby="attractions-heading">
+  <h1 id="attractions-heading">Sevärdheter</h1>
+
+  <article class="attraction-item">
+    <h2 class="attraction-title">Gamla Saluhallen</h2>
+    <p>Strosa bland stånd med lokala ostar, nybakat surdegsbröd och färska skaldjur bara fem minuters promenad från hotellet.</p>
+  </article>
+
+  <article class="attraction-item">
+    <h2 class="attraction-title">Klipporna vid Västervik</h2>
+    <p>Njut av ett uppfriskande morgondopp eller en kvällspromenad i solnedgången med utsikt över skärgården strax nedanför strandpromenaden.</p>
+  </article>
+
+  <article class="attraction-item">
+    <h2 class="attraction-title">Stadsparkens Rosenträdgård</h2>
+    <p>Koppla av bland över hundra olika sorters rosor, grusgångar och porlande fontäner mitt i stadens lummiga park.</p>
+  </article>
+
+  <article class="attraction-item">
+    <h2 class="attraction-title">Sjöfartsmuseet &amp; Utsiktstornet</h2>
+    <p>Upptäck stadens maritima historia i utställningarna och ta in en 360-graders utsikt över hamninloppet från tornet.</p>
+  </article>
+</section>
+
+      <section class="card media-box" aria-label="Bildgalleri från sevärdheter">
+        <h2>Bildspel</h2>
+        <img
+          id="carousel-img"
+          src="images/bild-pa-saluhall.webp"
+          alt="Besökare som strosar bland matstånd i Gamla Saluhallen"
+        >
+        <p id="carousel-caption">Gamla Saluhallen – lokala delikatesser fem minuter bort.</p>
+        <div class="carousel-controls">
+          <button type="button" id="prev-slide" class="btn">Föregående bild</button>
+          <button type="button" id="next-slide" class="btn">Nästa bild</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      GRAND HAVEN | Storgatan 1 | 123 45 Storstad | Telefon: 123-123 123 33
+    </div>
+  </footer>
+</body>
+</html>

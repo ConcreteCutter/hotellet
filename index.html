@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Välkommen till Grand Haven Hotel & Resort – boka rum, utforska sevärdheter och hitta till oss.">
+  <title>Välkommen | Grand Haven Hotel och Resort</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="banner">
+      <div class="banner-inner">
+        <picture>
+          <source media="(max-width: 500px)" srcset="images/logo-smal.webp">
+          <img
+            src="images/logo-bred.webp"
+            alt="Grand Haven Hotel och Resort – vy över loungen mot havet vid solnedgång"
+            class="banner-img"
+            width="1000"
+            height="172"
+          >
+        </picture>
+      </div>
+    </div>
+
+    <nav class="nav-bar" aria-label="Huvudnavigation">
+      <div class="nav-inner">
+        <a href="index.html" class="brand-link">GRAND HAVEN</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+          aria-label="Öppna eller stäng meny"
+        >
+          <span>Meny</span>
+          <span aria-hidden="true">&#9776;</span>
+        </button>
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="boka.html">Boka</a></li>
+          <li><a href="hitta.html">Hitta</a></li>
+          <li><a href="sevardigheter.html">Sevärdheter</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <div class="grid-two">
+      <section class="card" aria-labelledby="welcome-heading">
+        <h1 id="welcome-heading">Välkommen</h1>
+        <p>
+          På Grand Haven Hotel &amp; Resort möter du havsnära lugn året runt.
+        </p>
+        <p>
+          Vår personal ger personlig service vid både weekendresor och längre vistelser.
+        </p>
+        <p>
+          Bekväma rum väntar nära stadens parker, museer och kustklippor.
+        </p>
+        <img
+          src="images/hotell-verksamhet.webp"
+          alt="Hotellets personal välkomnar dig."
+          width="640"
+          height="427"
+        >
+      </section>
+
+      <aside class="card" aria-label="Höjdpunkter">
+        <h2>Det här väntar dig</h2>
+        <ul class="feature-list">
+          <li>Ljusa och tysta rum med utsikt över omgivningarna.</li>
+          <li>Gångavstånd till saluhall, parker, museum och kustklippor.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      GRAND HAVEN | Storgatan 1 | 123 45 Storstad | Telefon: 123-123 123 33
+    </div>
+  </footer>
+</body>
+</html>
